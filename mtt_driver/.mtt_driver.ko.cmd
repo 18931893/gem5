@@ -1,0 +1,1 @@
+savedcmd_/home/zzz/Desktop/mpton/mtt_driver/mtt_driver.ko := riscv64-linux-gnu-ld -r -melf64lriscv -z noexecstack --build-id=sha1  -T scripts/module.lds -o /home/zzz/Desktop/mpton/mtt_driver/mtt_driver.ko /home/zzz/Desktop/mpton/mtt_driver/mtt_driver.o /home/zzz/Desktop/mpton/mtt_driver/mtt_driver.mod.o;  true
