@@ -1,0 +1,1 @@
+savedcmd_/home/zzz/Desktop/mpton/mtt_driver/mtt_driver.mod := printf '%s\n'   mtt_driver.o | awk '!x[$$0]++ { print("/home/zzz/Desktop/mpton/mtt_driver/"$$0) }' > /home/zzz/Desktop/mpton/mtt_driver/mtt_driver.mod
